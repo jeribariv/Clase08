@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es-PE">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ejercicio22 - Propiedades CSS investigadas</title>
+  <style>
+    body { font-family: Arial, sans-serif; padding: 20px; background: #f5f5f5; }
+    h2 { color: #333; }
+    .caja { background: #fff; border: 1px solid #ccc; padding: 15px; margin-bottom: 20px; border-radius: 6px; }
+    code { background: #eee; padding: 2px 6px; border-radius: 3px; font-size: 14px; }
+
+    /* border-top */
+    .ej-border-top { border-top: 5px solid red; padding: 10px; }
+
+    /* border-bottom */
+    .ej-border-bottom { border-bottom: 5px dashed blue; padding: 10px; }
+
+    /* margin */
+    .ej-margin { margin: 30px; background: #d0f0d0; padding: 10px; }
+
+    /* padding */
+    .ej-padding { padding: 40px; background: #d0d0f0; }
+
+    /* vertical-align */
+    .ej-valign img { vertical-align: middle; }
+    .ej-valign span { vertical-align: top; }
+
+    /* text-indent */
+    .ej-indent { text-indent: 50px; }
+
+    /* text-wrap - nowrap */
+    .ej-nowrap { white-space: nowrap; overflow: hidden; width: 200px; background: #ffd; border: 1px solid #aaa; }
+
+    /* text-stroke (webkit) */
+    .ej-stroke {
+      font-size: 40px;
+      font-weight: bold;
+      -webkit-text-stroke: 2px #e00;
+      color: transparent;
+    }
+  </style>
+</head>
+<body>
+  <h1>Ejercicio 22 - Propiedades CSS Investigadas</h1>
+
+  <div class="caja">
+    <h2>1. border-top</h2>
+    <p>Aplica borde solo en la parte superior del elemento.</p>
+    <div class="ej-border-top">Este div tiene <code>border-top: 5px solid red;</code></div>
+  </div>
+
+  <div class="caja">
+    <h2>2. border-bottom</h2>
+    <p>Aplica borde solo en la parte inferior del elemento.</p>
+    <div class="ej-border-bottom">Este div tiene <code>border-bottom: 5px dashed blue;</code></div>
+  </div>
+
+  <div class="caja">
+    <h2>3. margin</h2>
+    <p>Espacio externo alrededor del elemento. Separa elementos entre sí.</p>
+    <div class="ej-margin">Este div tiene <code>margin: 30px;</code></div>
+  </div>
+
+  <div class="caja">
+    <h2>4. padding</h2>
+    <p>Espacio interno entre el contenido y el borde del elemento.</p>
+    <div class="ej-padding">Este div tiene <code>padding: 40px;</code></div>
+  </div>
+
+  <div class="caja">
+    <h2>5. vertical-align</h2>
+    <p>Alineación vertical de elementos en línea o celdas de tabla.</p>
+    <div class="ej-valign">
+      Texto normal
+      <img src="https://via.placeholder.com/30" alt="img" style="vertical-align:middle;">
+      <span style="font-size:24px; vertical-align:top;">↑ top</span>
+      <span style="font-size:10px; vertical-align:sub;">↓ sub</span>
+    </div>
+  </div>
+
+  <div class="caja">
+    <h2>6. text-indent</h2>
+    <p>Sangría en la primera línea de un párrafo.</p>
+    <p class="ej-indent">Este párrafo tiene <code>text-indent: 50px;</code> — la primera línea está sangrada 50 píxeles hacia la derecha.</p>
+  </div>
+
+  <div class="caja">
+    <h2>7. text-wrap (white-space: nowrap)</h2>
+    <p>Controla cómo se envuelve el texto. <code>nowrap</code> evita el salto de línea.</p>
+    <div class="ej-nowrap">Este texto muy largo no hace salto de línea aunque no quepa en el contenedor.</div>
+  </div>
+
+  <div class="caja">
+    <h2>8. -webkit-text-stroke</h2>
+    <p>Agrega contorno (stroke) al texto. Es una propiedad experimental WebKit.</p>
+    <p class="ej-stroke">TEXTO CON STROKE</p>
+    <p><code>-webkit-text-stroke: 2px #e00; color: transparent;</code></p>
+  </div>
+
+</body>
+</html>
